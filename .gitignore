@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.taste-skill/
+*.tsbuildinfo
+
+# Local tools, build outputs and credentials
+.wrangler/
+.env*
+!.env.example
+.dev.vars*
+playwright-report/
+test-results/
+qa/
+review/
+.audit/
+.verify.mjs
+out/
+.next/
